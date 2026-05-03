@@ -1,0 +1,18 @@
+# Backend
+facture/vendor/
+facture/node_modules/
+facture/.env
+facture/storage/*.key
+facture/storage/framework/cache/data/*
+facture/storage/framework/sessions/*
+facture/storage/framework/views/*
+facture/storage/logs/*
+
+# Frontend
+frontend/node_modules/
+frontend/.env
+frontend/dist/
+
+# OS
+.DS_Store
+Thumbs.db
